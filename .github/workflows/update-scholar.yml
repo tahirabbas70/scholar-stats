@@ -29,8 +29,12 @@ jobs:
 
       # Scholar often blocks GitHub's servers. A blocked day is normal, so this
       # step is allowed to fail without marking the whole run as failed.
+      # A request Scholar is blocking can hang, so the step is capped at 15 minutes.
       - name: Fetch Google Scholar stats
         continue-on-error: true
+        timeout-minutes: 15
+        env:
+          PYTHONUNBUFFERED: "1"
         run: python fetch_scholar.py
 
       - name: Commit scholar.json if it changed
