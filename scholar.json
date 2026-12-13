@@ -1,9 +1,9 @@
 {
   "name": "Tahir Abbas",
-  "citations": 5814,
-  "citations_5y": 2319,
+  "citations": 5830,
+  "citations_5y": 2335,
   "h_index": 38,
-  "i10_index": 82,
+  "i10_index": 84,
   "per_year": [
     {
       "year": 2002,
@@ -83,15 +83,15 @@
     },
     {
       "year": 2021,
-      "count": 325
+      "count": 324
     },
     {
       "year": 2022,
-      "count": 368
+      "count": 369
     },
     {
       "year": 2023,
-      "count": 334
+      "count": 335
     },
     {
       "year": 2024,
@@ -103,9 +103,9 @@
     },
     {
       "year": 2026,
-      "count": 481
+      "count": 496
     }
   ],
   "profile_url": "https://scholar.google.com/citations?user=ftpxQ0MAAAAJ",
-  "updated": "2026-12-11"
+  "updated": "2026-12-13"
 }
